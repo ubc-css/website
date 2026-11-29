@@ -9,6 +9,20 @@ import './PastEvents.css'
 
 const pastEvents: PastEventCardProps[] = [
     {
+        name: 'Coglloween',
+        year: 2026,
+        description: 'A spooky night featuring Halloween-themed acitivties like Mafia, Make Your Own Slime, and costume contest!',
+        photos: [
+            { src: img('events/2026.27/Halloween1.JPG'), alt: 'Students in costume taking photos together.'},
+            { src: img('events/2026.27/Halloween2.JPG'), alt: 'Students with halloween makeup.'},
+            { src: img('events/2026.27/Halloween3.JPG'), alt: 'Students having fun while making slime.'},
+            { src: img('events/2026.27/Halloween4.JPG'), alt: 'Students participating in Mafia.'},
+            { src: img('events/2026.27/Halloween5.JPG'), alt: 'Students dress up as Charlie Brown and Snoopy.'},
+            { src: img('events/2026.27/Halloween6.JPG'), alt: 'Students in costume taking a group photo.'},
+            { src: img('events/2026.27/Halloween7.JPG'), alt: 'Students getting ready for a Mafia game.'},
+        ],
+    },
+    {
         name: 'Meet The Profs',
         year: 2026,
         description: 'An annual evening of COGSy vibes, great convos, and even better company! Chat with professors and peers across the COGS disciplines in a casual setting and snag some free food and drinks!',
