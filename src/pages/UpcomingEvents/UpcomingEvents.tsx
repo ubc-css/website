@@ -9,21 +9,19 @@ import './UpcomingEvents.css'
 
 const upcomingEvents: UpcomingEventCardProps[] = [
     {
-        name: 'Portfolio Workshop',
-        date: '2026-10-23',
-        time: '6:00 PM - 8:00 PM',
-        location: 'Henry Angus Building, Room 235',
+        name: 'COG-SINO CSS Winter Formal',
+        date: '2026-12-04',
+        time: '6:00 PM - 7:30 PM',
+        location: 'ASC, Floor 2',
         description:
             <>
-Interested in UX design as a career? Have projects you’re proud of but don’t know how to show them off? 🤔 <br /> <br />
+Celebrate the end of term and welcome the holiday season with a <b>COGS-ino Winter Formal</b> hosted by the CSS! The cards are in your favour to gamble (WITH FAKE MONEY) and take a change on games, lotteries, and prizes! 🤩 <br /> <br />
+Bring your poker face to this celebration of COGS casino night, complete with a free catered dinner, drinks, and ultimate COGS casino connections! 🎰⚙️<br /> <br />
 
-The CSS is excited to present our Portfolio Workshop with <b>Designed Forward</b> hosted by founder <b>Matt Karakilic</b>, a UX design leader and Emily Carr instructor. Designed Forward is a UX coaching and career community for designers of all backgrounds. Learn what makes a portfolio stand out, how to show your process, and how to tell the story behind your work. Whether you’re starting from scratch or polishing what you have, this one’s for you! <br /> <br />
-
-<i>Looking for professional feedback on your own portfolio? Submit a link to yours via the Luma by <b>October 20th 11:59PM</b>. Only a limited number of portfolios will be reviewed during the workshop so get yours in today!!</i>
+<i>Note: No real money will be exchanged at this event. All games will use artificial money with no real value.</i>
              </>,
         images: [
-            {src: img('events/Graphics/portfolioWorkshop1.png'), alt: 'Portfolio Workshop graphic'},
-            {src: img('events/Graphics/portfolioWorkshop2.png'), alt: 'Portfolio Workshop graphic'}
+            {src: img('events/Graphics/cogsinoWinterFormal.png'), alt: 'Cog-sino graphic'}
         ],
         rsvpHref: "https://luma.com/rbs9wz1u?utm_source=cogsubc_linktree",
     },
