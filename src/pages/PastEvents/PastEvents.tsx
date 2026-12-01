@@ -9,6 +9,18 @@ import './PastEvents.css'
 
 const pastEvents: PastEventCardProps[] = [
     {
+        name: 'Gearing Up for 402',
+        year: 2026,
+        description: 'An event to prepare students for their upcoming COGS402 project through chatting with professors and alumni!',
+        photos: [
+            { src: img('events/2026.27/gearingUp1.JPG'), alt: 'Group photo of panelists and CSS execs.'},
+            { src: img('events/2026.27/gearingUp2.JPG'), alt: 'Students are chatting with professors and alumni.'},
+            { src: img('events/2026.27/gearingUp3.JPG'), alt: 'An alumni is sharing his experience with 402.'},
+            { src: img('events/2026.27/gearingUp4.JPG'), alt: 'The room is getting busy as everyone is engaging in discussions'},
+            { src: img('events/2026.27/gearingUp5.JPG'), alt: 'Students are listening to the presentation.'},
+        ],
+    },
+    {
         name: 'Coglloween',
         year: 2026,
         description: 'A spooky night featuring Halloween-themed acitivties like Mafia, Make Your Own Slime, and costume contest!',
