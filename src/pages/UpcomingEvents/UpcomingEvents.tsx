@@ -23,7 +23,7 @@ Bring your poker face to this celebration of COGS casino night, complete with a 
         images: [
             {src: img('events/Graphics/cogsinoWinterFormal.png'), alt: 'Cog-sino graphic'}
         ],
-        rsvpHref: "https://luma.com/rbs9wz1u?utm_source=cogsubc_linktree",
+        rsvpHref: "https://www.showpass.com/cog-sino-2027-css-winter-formal/",
     },
 ]
 
